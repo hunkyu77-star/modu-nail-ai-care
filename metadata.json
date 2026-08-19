@@ -1,0 +1,6 @@
+{
+  "name": "모두의 네일 (Modu Nail)",
+  "description": "질환 정보 기반 찾아가는 취약계층 네일 돌봄 AI 큐레이션 플랫폼",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
